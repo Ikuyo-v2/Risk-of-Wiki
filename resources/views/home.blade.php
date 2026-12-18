@@ -17,12 +17,14 @@
                 <img src="{{ asset('images/risk-of-rain-2.png') }}" alt="logo" class="h-14 w-auto">
                 <p class="text-shadow-[1px_1px_0px_rgba(0,0,0,1)] text-[30px] text-white">Risk of Wiki</p>
             </a>
+
             <div class="ml-4 flex min-w-0 flex-1 justify-end gap-2">
-                <a href="#" class="border-3 border-white w-full max-w-md h-10 p-1 bg-black flex items-stretch">
-                    <div class="border-2 flex-1 flex items-center">
-                        <p class="px-2 text-left">search</p>
-                    </div>
-                </a>
+                <div class="border-3 border-white w-full max-w-md h-10 p-1 bg-black flex items-stretch">
+                    <input class="border-2 flex-1 px-2 py-1 focus:outline-none"
+                        placeholder="Search..." type="text" name="search"
+                        id="search" autocomplete="off">
+                </div>
+                
                 <a href="#" class="border-3 border-white w-30 h-10 p-1 flex">
                     <div class=" flex items-center">
                         <p class="px-2 text-left">User11</p>
