@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
+    <link class="" rel="icon" type="image/risk-of-rain-2.png" href="{{ asset('images/risk-of-rain-2.png') }}">
     <title>Risk of Wiki</title>
 </head>
 
@@ -31,8 +32,40 @@
         </div>
     </div>
 
+    {{-- Content --}}
+    <section class="relative z-10 mx-4 mt-16 grid grid-cols-1 gap-4 lg:grid-cols-[12rem_minmax(0,1fr)]">
+        <x-corner-frame>
+            <aside class="relative bg-[#252F37] p-4">
+                <h2 class="mb-3 font-bold">Navigation</h2>
+                <nav class="flex flex-col gap-2">
+                    <a href="#" class="bg-[#344651] p-2 hover:bg-[#465d6b]">Main Page</a>
+                    <a href="#" class="bg-[#344651] p-2 hover:bg-[#465d6b]">Items</a>
+                    <a href="#" class="bg-[#344651] p-2 hover:bg-[#465d6b]">Survivors</a>
+                    <a href="#" class="bg-[#344651] p-2 hover:bg-[#465d6b]">Monsters</a>
+                </nav>
+            </aside>
+        </x-corner-frame>
+
+        <x-corner-frame class="p-4">
+
+            <main class="relative min-w-0 bg-[#252F37] p-4">
+                <h2 class="font-bold">Navigation</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident alias, dolorem voluptas dolorum
+                    odit aliquid dolor numquam explicabo vero! A repellat incidunt dolore quam, pariatur ab inventore
+                    suscipit sint at!
+                </p>
+
+            </main>
+        </x-corner-frame>
+
+    </section>
+
+
+    {{-- Background --}}
     <img src="{{ asset('images/titanic_plains1.png') }}"
         class="fixed top-14 left-0 z-0 h-[calc(100vh-3.5rem)] w-full object-cover" alt="Titanic Plains">
+
 </body>
 
 </html>
