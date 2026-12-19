@@ -34,8 +34,9 @@
     </div>
 
     {{-- Content --}}
-    <section class="relative z-10 pt-10 mx-8 mt-20 grid grid-cols-1 gap-4 lg:grid-cols-[12rem_minmax(0,1fr)] lg:items-start">
-        <x-corner-frame>
+    <section
+        class="relative z-10 pt-10 mx-8 mt-20 grid grid-cols-1 gap-4 lg:grid-cols-[12rem_minmax(0,1fr)] lg:items-start">
+        <x-corner-frame class="lg:sticky lg:top-20 lg:self-start">
             <aside class="relative bg-[#252F37] px-3 pb-3 pt-1 ">
                 <h2 class="text-center text-[24px] mb-0 font-bold">Navigation</h2>
                 <nav class="flex flex-col gap-2">
