@@ -1,0 +1,28 @@
+<svg width="44" height="45" viewBox="0 0 44 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="-0.5" y="0.5" width="41" height="42" transform="matrix(-1 0 0 1 42 1)" stroke="black"/>
+<rect x="1" y="1" width="42" height="43" fill="#40515D"/>
+<mask id="stroke0_152_225" fill="white">
+<path d="M43 1H1V44H43V1Z"/>
+</mask>
+<rect x="1" y="1" width="42" height="43" stroke-width="4" stroke-linejoin="bevel" stroke="#4E6273" mask="url(#stroke0_152_225)"/>
+<mask id="stroke1_152_225" maskUnits="userSpaceOnUse" x="0" y="0" width="44" height="45" fill="black">
+<rect fill="white" width="44" height="45"/>
+<path d="M43 1H1V44H43V1Z"/>
+</mask>
+<rect x="1" y="1" width="42" height="43" stroke-width="2" stroke-linejoin="bevel" stroke="#929292" mask="url(#stroke1_152_225)"/>
+<rect x="2" y="2" width="40" height="41" rx="6" fill="#40515D" stroke-width="2" stroke-linejoin="bevel" stroke="#4E6273"/>
+<g filter="url(#filter0_d_152_225)">
+<path d="M24.248 30.192L26.804 27.6L22.376 22.452L26.84 17.304L24.248 14.676L16.472 22.452L24.248 30.192Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_d_152_225" x="16.4717" y="14.6758" width="11.2682" height="16.4161" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="0.9" dy="0.9"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_152_225"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_152_225" result="shape"/>
+</filter>
+</defs>
+</svg>
