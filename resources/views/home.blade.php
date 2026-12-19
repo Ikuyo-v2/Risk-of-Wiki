@@ -20,8 +20,8 @@
 
             <div class="ml-4 flex min-w-0 flex-1 justify-end gap-2">
                 <div class="border-3 border-white w-full max-w-md h-10 p-1  flex items-stretch">
-                    <input class="border-2 flex-1 px-2 py-1 focus:outline-none bg-black" placeholder="Search..." type="text"
-                        name="search" id="search" autocomplete="off">
+                    <input class="border-2 flex-1 px-2 py-1 focus:outline-none bg-black" placeholder="Search..."
+                        type="text" name="search" id="search" autocomplete="off">
                 </div>
 
                 <a href="#" class="border-3 border-white w-30 h-10 p-1 flex">
@@ -73,8 +73,7 @@
                             <p>Monsters</p>
                         </div>
                     </a>
-                    <x-corner-frame corner-color="#FFE651"
-                        class="border-3 border-[#867926]! bg-[#4E6273]! px-1 py-1">
+                    <x-corner-frame corner-color="#FFE651" class="border-3 border-[#867926]! bg-[#4E6273]! px-1 py-1">
                         <a href="#"
                             class="block rounded-[3px] bg-[#40515D] pl-3 py-1 text-[24px] leading-none hover:bg-[#4E6273]">
                             <p>Enviroment</p>
@@ -82,7 +81,7 @@
                     </x-corner-frame>
                     <a href="#" class="text-[24px] bg-[#4E6273] border-3 border-[#929292] px-0.75 py-0.75">
                         <div class="bg-[#40515D] rounded-[3px] pl-3 py-1 leading-none hover:bg-[#4E6273]">
-                            <p>Drones</p> 
+                            <p>Drones</p>
                         </div>
                     </a>
                     <a href="#" class="text-[24px] bg-[#4E6273] border-3 border-[#929292] px-0.75 py-0.75">
@@ -96,55 +95,76 @@
         </x-corner-frame>
 
         <div>
-            <x-corner-frame class="p-4">
+            <x-corner-frame class=" bg-[#4E6273]!">
+                <div class="flex flex-row">
+                    <div class="bg-[#4E6273] pb-1">
+                        <div class="w-fit h-fit border-4 border-[#252F37] p-1 mt-3 mx-5">
+                            <x-corner-frame class=" w-fit">
+                                <img src="{{asset('images/void_locus1.png')}}" class="w-15 h-15 object-cover"
+                                    alt="content">
+                            </x-corner-frame>
+                        </div>
+                    </div>
 
-                <main class="relative min-w-0 bg-[#252F37] p-4">
-                    <h2 class="font-bold">Navigation</h2>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident alias, dolorem voluptas
-                        dolorum
-                        odit aliquid dolor numquam explicabo vero! A repellat incidunt dolore quam, pariatur ab
-                        inventore
-                        suscipit sint at! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt a, nemo
-                        laboriosam nobis alias dolorum. Deserunt nulla vel doloremque, aut ab aspernatur a, sapiente
-                        numquam
-                        quae non quibusdam alias assumenda! Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Provident alias, dolorem voluptas dolorum
-                        odit aliquid dolor numquam explicabo vero! A repellat incidunt dolore quam, pariatur ab
-                        inventore
-                        suscipit sint at! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt a, nemo
-                        laboriosam nobis alias dolorum. Deserunt nulla vel doloremque, aut ab aspernatur a, sapiente
-                        numquam
-                        quae non quibusdam alias assumenda!Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Provident alias, dolorem voluptas dolorum
-                        odit aliquid dolor numquam explicabo vero! A repellat incidunt dolore quam, pariatur ab
-                        inventore
-                        suscipit sint at! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt a, nemo
-                        laboriosam nobis alias dolorum. Deserunt nulla vel doloremque, aut ab aspernatur a, sapiente
-                        numquam
-                        quae non quibusdam alias assumenda!Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Provident alias, dolorem voluptas dolorum
-                        odit aliquid dolor numquam explicabo vero! A repellat incidunt dolore quam, pariatur ab
-                        inventore
-                        suscipit sint at! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt a, nemo
-                        laboriosam nobis alias dolorum. Deserunt nulla vel doloremque, aut ab aspernatur a, sapiente
-                        numquam
-                        quae non quibusdam alias assumenda!Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Provident alias, dolorem voluptas dolorum
-                        odit aliquid dolor numquam explicabo vero! A repellat incidunt dolore quam, pariatur ab
-                        inventore
-                        suscipit sint at! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt a, nemo
-                        laboriosam nobis alias dolorum. Deserunt nulla vel doloremque, aut ab aspernatur a, sapiente
-                        numquam
-                        quae non quibusdam alias assumenda!Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Provident alias, dolorem voluptas dolorum
-                        odit aliquid dolor numquam explicabo vero! A repellat incidunt dolore quam, pariatur ab
-                        inventore
-                        suscipit sint at! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt a, nemo
-                        laboriosam nobis alias dolorum. Deserunt nulla vel doloremque, aut ab aspernatur a, sapiente
-                        numquam
-                        quae non quibusdam alias assumenda!
-                    </p>
+                    <div class="pb-1 pt-3 flex flex-col justify-center gap-0 items-start">
+                        <h1 class="text-[32px] font-bold leading-none">Void Locus</h1>
+                        <h1 class="text-[#929292] text-[24px] font-bold leading-none">Enviroment</h1>
+
+                    </div>
+                </div>
+
+
+                <main class="relative min-w-0 bg-[#40515D] p-5">
+
+                    <div class="bg-[#252F37] p-4 shadow-[inset_0_0_6px_rgba(0,0,0,0.8)]">
+                        <h2 class="font-bold">Navigation</h2>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident alias, dolorem voluptas
+                            dolorum
+                            odit aliquid dolor numquam explicabo vero! A repellat incidunt dolore quam, pariatur ab
+                            inventore
+                            suscipit sint at! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt a, nemo
+                            laboriosam nobis alias dolorum. Deserunt nulla vel doloremque, aut ab aspernatur a, sapiente
+                            numquam
+                            quae non quibusdam alias assumenda! Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Provident alias, dolorem voluptas dolorum
+                            odit aliquid dolor numquam explicabo vero! A repellat incidunt dolore quam, pariatur ab
+                            inventore
+                            suscipit sint at! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt a, nemo
+                            laboriosam nobis alias dolorum. Deserunt nulla vel doloremque, aut ab aspernatur a, sapiente
+                            numquam
+                            quae non quibusdam alias assumenda!Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Provident alias, dolorem voluptas dolorum
+                            odit aliquid dolor numquam explicabo vero! A repellat incidunt dolore quam, pariatur ab
+                            inventore
+                            suscipit sint at! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt a, nemo
+                            laboriosam nobis alias dolorum. Deserunt nulla vel doloremque, aut ab aspernatur a, sapiente
+                            numquam
+                            quae non quibusdam alias assumenda!Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Provident alias, dolorem voluptas dolorum
+                            odit aliquid dolor numquam explicabo vero! A repellat incidunt dolore quam, pariatur ab
+                            inventore
+                            suscipit sint at! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt a, nemo
+                            laboriosam nobis alias dolorum. Deserunt nulla vel doloremque, aut ab aspernatur a, sapiente
+                            numquam
+                            quae non quibusdam alias assumenda!Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Provident alias, dolorem voluptas dolorum
+                            odit aliquid dolor numquam explicabo vero! A repellat incidunt dolore quam, pariatur ab
+                            inventore
+                            suscipit sint at! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt a, nemo
+                            laboriosam nobis alias dolorum. Deserunt nulla vel doloremque, aut ab aspernatur a, sapiente
+                            numquam
+                            quae non quibusdam alias assumenda!Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Provident alias, dolorem voluptas dolorum
+                            odit aliquid dolor numquam explicabo vero! A repellat incidunt dolore quam, pariatur ab
+                            inventore
+                            suscipit sint at! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt a, nemo
+                            laboriosam nobis alias dolorum. Deserunt nulla vel doloremque, aut ab aspernatur a, sapiente
+                            numquam
+                            quae non quibusdam alias assumenda!
+                        </p>
+
+                    </div>
 
                 </main>
             </x-corner-frame>
