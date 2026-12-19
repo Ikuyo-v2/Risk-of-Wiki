@@ -34,7 +34,7 @@
     </div>
 
     {{-- Content --}}
-    <section class="relative z-10 mx-4 mt-20 grid grid-cols-1 gap-4 lg:grid-cols-[12rem_minmax(0,1fr)] lg:items-start">
+    <section class="relative z-10 pt-10 mx-8 mt-20 grid grid-cols-1 gap-4 lg:grid-cols-[12rem_minmax(0,1fr)] lg:items-start">
         <x-corner-frame>
             <aside class="relative bg-[#252F37] px-3 pb-3 pt-1 ">
                 <h2 class="text-center text-[24px] mb-0 font-bold">Navigation</h2>
@@ -115,7 +115,7 @@
 
 
                 <main class="relative min-w-0 bg-[#40515D] p-5">
-                    <div class="bg-[#252F37] p-4 shadow-[inset_0_0_6px_rgba(0,0,0,0.8)]">
+                    <div class="bg-[#252F37] pb-30 p-8 shadow-[inset_0_0_6px_rgba(0,0,0,0.8)]">
                         <div class="grid gap-4 grid-cols-2 lg:items-start">
                             <x-corner-frame class="bg-[#40515D]! p-4">
                                 <h1 class="text-[32px] font-bold leading-none">Void Locus</h1>
@@ -176,8 +176,130 @@
                             </div>
                         </div>
 
-                        <div>
-                            
+                        <div class="pt-10 grid grid-cols-1 gap-8">
+                            <x-corner-frame class="bg-[#40515D]! p-4">
+                                <h1 class="text-[32px] font-bold leading-none">Monsters</h1>
+                                <hr class="my-1 border-t-2 border-[#929292]">
+                                <div class="grid grid-cols-2 gap-10 pt-4 pr-20">
+
+                                    <div class="flex items-center">
+                                        <x-corner-frame class="w-fit p-0">
+                                            <a href="#">
+                                                <img src="{{asset('images/void_reaver.png')}}" class="w-20 h-auto"
+                                                    alt="interactables"></a>
+                                        </x-corner-frame>
+                                        <p class="pl-4 text-[24px]">Void Reaver</p>
+                                    </div>
+
+                                    <div class="flex items-center">
+                                        <x-corner-frame class="w-fit p-0">
+                                            <a href="#">
+                                                <img src="{{asset('images/void_jailer.png')}}" class="w-20 h-auto"
+                                                    alt="interactables"></a>
+                                        </x-corner-frame>
+                                        <p class="pl-4 text-[24px]">Void Jailer</p>
+                                    </div>
+
+                                    <div class="flex items-center">
+                                        <x-corner-frame class="w-fit p-0">
+                                            <a href="#">
+                                                <img src="{{asset('images/void_barnacles.png')}}" class="w-20 h-auto"
+                                                    alt="interactables"></a>
+                                        </x-corner-frame>
+                                        <p class="pl-4 text-[24px]">Void Barnacles</p>
+                                    </div>
+
+                                    <div class="flex items-center">
+                                        <x-corner-frame class="w-fit p-0">
+                                            <a href="#">
+                                                <img src="{{asset('images/void_devastator.png')}}" class="w-20 h-auto"
+                                                    alt="interactables"></a>
+                                        </x-corner-frame>
+                                        <p class="pl-4 text-[24px]">Void Devastator</p>
+                                    </div>
+
+                                </div>
+                            </x-corner-frame>
+
+                            <x-corner-frame class="bg-[#40515D]! p-4">
+                                <h1 class="text-[32px] font-bold leading-none">Interactables</h1>
+                                <hr class="my-1 border-t-2 border-[#929292]">
+                                <div class="grid grid-cols-2 gap-10 pt-4 pr-20">
+
+                                    <div class="flex items-center">
+                                        <x-corner-frame class="w-fit p-0">
+                                            <a href="#">
+                                                <img src="{{asset('images/void_cradles.png')}}" class="w-20 h-auto"
+                                                    alt="interactables"></a>
+                                        </x-corner-frame>
+                                        <p class="pl-4 text-[24px]">Void Cradles</p>
+                                    </div>
+
+                                    <div class="flex items-center">
+                                        <x-corner-frame class="w-fit p-0">
+                                            <a href="#">
+                                                <img src="{{asset('images/void_potential.png')}}" class="w-20 h-auto"
+                                                    alt="interactables"></a>
+                                        </x-corner-frame>
+                                        <p class="pl-4 text-[24px]">Void Potential</p>
+                                    </div>
+
+                                    <div class="flex items-center">
+                                        <x-corner-frame class="w-fit p-0">
+                                            <a href="#">
+                                                <img src="{{asset('images/void_stalk.png')}}" class="w-20 h-auto"
+                                                    alt="interactables"></a>
+                                        </x-corner-frame>
+                                        <p class="pl-4 text-[24px]">Void Stalk</p>
+                                    </div>
+
+                                    <div class="flex items-center">
+                                        <x-corner-frame class="w-fit p-0">
+                                            <a href="#">
+                                                <img src="{{asset('images/void_signal.png')}}" class="w-20 h-auto"
+                                                    alt="interactables"></a>
+                                        </x-corner-frame>
+                                        <p class="pl-4 text-[24px]">Void Signal</p>
+                                    </div>
+
+                                </div>
+                            </x-corner-frame>
+
+                            <x-corner-frame class="bg-[#40515D]! p-4">
+                                <h1 class="text-[32px] font-bold leading-none">Lore</h1>
+                                <hr class="my-1 border-t-2 border-[#929292]">
+                                <div class="space-y-4 text-[18px] leading-5">
+                                    <p>
+                                        I just saw a portal and I just… decided to step through. Why? Because I’m a
+                                        moron,
+                                        that’s why.
+                                    </p>
+                                    <p>
+                                        The fog keeps it stable – the cells and the joints. The cradles. They like the
+                                        fog.
+                                    </p>
+                                    <p>
+                                        I’ve tried choking them – stop the fog- but they last a while. A lot longer than
+                                        I’d
+                                        survive in the fog. Couple hours, maybe.
+                                    </p>
+                                    <p>
+                                        The cradle goo is sustainable – I feed it, and in return it gives me food.
+                                        Tastes
+                                        like clam chowder, sorta.
+                                    </p>
+                                    <p>
+                                        I see things come and go, ferried by giant beasts. When they swim close, I can
+                                        see
+                                        inside. I’ve seen creatures and weapons and ships – ferried from the dark end to
+                                        the
+                                        light. Seen planets and moons, too. Not sure where they’re taking it all. Swear
+                                        I
+                                        saw a CHEF bot once.
+                                    </p>
+                                    <p>Anyways, uh… where do I go from here?</p>
+                                </div>
+                            </x-corner-frame>
                         </div>
                     </div>
                 </main>
@@ -189,8 +311,8 @@
 
 
     {{-- Background --}}
-    <img src="{{ asset('images/titanic_plains1.png') }}"
-        class="fixed top-14 left-0 z-0 h-[calc(100vh-3.5rem)] w-full object-cover" alt="Titanic Plains">
+    <img src="{{ asset('images/void_locus1.png') }}"
+        class="fixed top-14 left-0 z-0 h-[calc(100vh-3.5rem)] w-full object-cover" alt="Background">
 
 </body>
 
