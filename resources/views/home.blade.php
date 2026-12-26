@@ -25,12 +25,99 @@
                 </p>
             </x-corner-frame>
         </div>
-            <div>
-                <x-corner-frame>
-                    <img src="{{asset('images/risk-of-rain-2_banner.png')}}" alt="">
-                </x-corner-frame>
-            </div>
+        <div>
+            <x-corner-frame>
+                <img src="{{asset('images/risk-of-rain-2_banner.png')}}" alt="">
+            </x-corner-frame>
         </div>
+    </div>
+
+    <div class="pt-10 grid grid-cols-1 gap-8">
+        <x-corner-frame class="bg-none! p-4">
+            <h1 class="text-[32px] text-center font-bold leading-none">Contents</h1>
+            <div class="grid grid-cols-3 pt-4 gap-3">
+
+                <div class="flex items-center bg-[#40515D]! border-4 border-[#929292] p-2">
+                    <x-corner-frame class="w-fit p-0">
+                        <a href="#">
+                            <img src="{{asset('images/survivor.png')}}" class="w-20 h-auto" alt="interactables"></a>
+                    </x-corner-frame>
+                    <p class="pl-4 text-[24px] ">Survivors</p>
+                </div>
+
+                <div class="flex items-center bg-[#40515D]! border-4 border-[#929292] p-2">
+                    <x-corner-frame class="w-fit p-0">
+                        <a href="#">
+                            <img src="{{asset('images/item.png')}}" class="w-20 h-auto" alt="interactables"></a>
+                    </x-corner-frame>
+                    <p class="pl-4 text-[24px] ">Items</p>
+                </div>
+
+                <div class="flex items-center bg-[#40515D]! border-4 border-[#929292] p-2">
+                    <x-corner-frame class="w-fit p-0">
+                        <a href="#">
+                            <img src="{{asset('images/drone.png')}}" class="w-20 h-auto" alt="interactables"></a>
+                    </x-corner-frame>
+                    <p class="pl-4 text-[24px] ">Drones</p>
+                </div>
+
+                <div class="flex items-center bg-[#40515D]! border-4 border-[#929292] p-2">
+                    <x-corner-frame class="w-fit p-0">
+                        <a href="#">
+                            <img src="{{asset('images/monster.png')}}" class="w-20 h-auto" alt="interactables"></a>
+                    </x-corner-frame>
+                    <p class="pl-4 text-[24px] ">Monsters</p>
+                </div>
+
+                <div class="flex items-center bg-[#40515D]! border-4 border-[#929292] p-2">
+                    <x-corner-frame class="w-fit p-0">
+                        <a href="#">
+                            <img src="{{asset('images/enviroment.png')}}" class="w-20 h-20 object-cover"
+                                alt="interactables"></a>
+                    </x-corner-frame>
+                    <p class="pl-4 text-[24px] ">Enviroments</p>
+                </div>
+
+                <div class="flex items-center bg-[#40515D]! border-4 border-[#929292] p-2">
+                    <x-corner-frame class="w-fit p-0">
+                        <a href="#">
+                            <img src="{{asset('images/interactable.png')}}" class="w-20 h-auto" alt="interactables"></a>
+                    </x-corner-frame>
+                    <p class="pl-4 text-[24px] ">Interactables</p>
+                </div>
+
+            </div>
+        </x-corner-frame>
+
+        <x-corner-frame class="bg-none! p-4">
+            <h1 class="text-[32px] text-center font-bold leading-none">Survivors</h1>
+            <div class="grid grid-cols-7 pt-4 gap-5">
+
+                @foreach (range(1, 21) as $survivor)
+                    <x-corner-frame class="w-fit p-0 bg-[#252F37]!">
+                        <a href="#">
+                            <img src="{{ asset('images/survivors/' . $survivor . '.png') }}" class="w-30 h-30 " alt="surv"></a>
+                    </x-corner-frame>
+                @endforeach
+
+
+            </div>
+        </x-corner-frame>
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+
+
 
 
 
