@@ -1,7 +1,7 @@
 -[] main-layout: make the sidebar react to the current page
 -[] work on the next and prev button
 -[] add a gap from the main section and footer
--[]
+-[] add popup system
 -[]
 -[]
 -[]
