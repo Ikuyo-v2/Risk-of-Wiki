@@ -58,148 +58,27 @@
     <div class="pt-10 grid grid-cols-1 gap-8">
 
 
-
-        {{--- Lore Column --}}
         <x-corner-frame class="bg-[#40515D]! p-4">
-            <h1 class="text-[32px] font-bold leading-none">Deep Void Signal</h1>
+            <h1 class="text-[32px] font-bold leading-none">Item Drops</h1>
             <hr class="my-1 border-t-2 border-[#929292]">
-            <div class="space-y-4 text-[18px] leading-5">
-                <p>
-                    The Void Locus contains 4 randomly placed Deep Void Signals, which act very
-                    similar to the Cells in the Void Fields. Once one is activated, a protective
-                    bubble forms around the Signal, the entire Void Locus fills with Void Fog that
-                    will continuously damage all players and their allies that are not inside the
-                    bubble's radius, and multiple Void enemies are spawned. The player(s) will have
-                    to remain inside the bubble until the Signal is fully charged. After one has
-                    finished charging, the air in the Void Locus will be safe again until another
-                    Signal is activated. Once all four are charged, another Void Portal will form
-                    near the top of the Hidden Realm, leading to SotV IconThe Planetarium The
-                    Planetarium.
-                </p>
+            <br>
+            <div class="text-[18px] leading-5 gap-1 grid grid-cols-20">
+
+
+                @for ($i = 0; $i < 50; $i++)
+                    <div
+                        class="relative w-fit h-fit border-4 border-[#043D01] bg-[#026734] transition-transform duration-200 ease-in-out hover:scale-120 hover:z-10 hover:border-[#6e790c]">
+                        <img src="{{ asset('images/atg.png') }}" alt="" class="block">
+                    </div>
+                @endfor
+
+
+
             </div>
         </x-corner-frame>
 
 
-        <x-corner-frame class="bg-[#40515D]! p-4">
-            <h1 class="text-[32px] font-bold leading-none">Monsters</h1>
-            <hr class="my-1 border-t-2 border-[#929292]">
-            <div class="grid grid-cols-2 gap-10 pt-4 pr-20">
 
-                <div class="flex items-center">
-                    <x-corner-frame class="w-fit p-0">
-                        <a href="#">
-                            <img src="{{asset('images/void_reaver.png')}}" class="w-20 h-auto" alt="interactables"></a>
-                    </x-corner-frame>
-                    <p class="pl-4 text-[24px]">Void Reaver</p>
-                </div>
-
-                <div class="flex items-center">
-                    <x-corner-frame class="w-fit p-0">
-                        <a href="#">
-                            <img src="{{asset('images/void_jailer.png')}}" class="w-20 h-auto" alt="interactables"></a>
-                    </x-corner-frame>
-                    <p class="pl-4 text-[24px]">Void Jailer</p>
-                </div>
-
-                <div class="flex items-center">
-                    <x-corner-frame class="w-fit p-0">
-                        <a href="#">
-                            <img src="{{asset('images/void_barnacles.png')}}" class="w-20 h-auto"
-                                alt="interactables"></a>
-                    </x-corner-frame>
-                    <p class="pl-4 text-[24px]">Void Barnacles</p>
-                </div>
-
-                <div class="flex items-center">
-                    <x-corner-frame class="w-fit p-0">
-                        <a href="#">
-                            <img src="{{asset('images/void_devastator.png')}}" class="w-20 h-auto"
-                                alt="interactables"></a>
-                    </x-corner-frame>
-                    <p class="pl-4 text-[24px]">Void Devastator</p>
-                </div>
-
-            </div>
-        </x-corner-frame>
-
-        {{--- list Column --}}
-        <x-corner-frame class="bg-[#40515D]! p-4">
-            <h1 class="text-[32px] font-bold leading-none">Interactables</h1>
-            <hr class="my-1 border-t-2 border-[#929292]">
-            <div class="grid grid-cols-2 gap-10 pt-4 pr-20">
-
-                <div class="flex items-center">
-                    <x-corner-frame class="w-fit p-0">
-                        <a href="#">
-                            <img src="{{asset('images/void_cradles.png')}}" class="w-20 h-auto" alt="interactables"></a>
-                    </x-corner-frame>
-                    <p class="pl-4 text-[24px]">Void Cradles</p>
-                </div>
-
-                <div class="flex items-center">
-                    <x-corner-frame class="w-fit p-0">
-                        <a href="#">
-                            <img src="{{asset('images/void_potential.png')}}" class="w-20 h-auto"
-                                alt="interactables"></a>
-                    </x-corner-frame>
-                    <p class="pl-4 text-[24px]">Void Potential</p>
-                </div>
-
-                <div class="flex items-center">
-                    <x-corner-frame class="w-fit p-0">
-                        <a href="#">
-                            <img src="{{asset('images/void_stalk.png')}}" class="w-20 h-auto" alt="interactables"></a>
-                    </x-corner-frame>
-                    <p class="pl-4 text-[24px]">Void Stalk</p>
-                </div>
-
-                <div class="flex items-center">
-                    <x-corner-frame class="w-fit p-0">
-                        <a href="#">
-                            <img src="{{asset('images/void_signal.png')}}" class="w-20 h-auto" alt="interactables"></a>
-                    </x-corner-frame>
-                    <p class="pl-4 text-[24px]">Void Signal</p>
-                </div>
-
-            </div>
-        </x-corner-frame>
-
-        {{--- Lore Column --}}
-        <x-corner-frame class="bg-[#40515D]! p-4">
-            <h1 class="text-[32px] font-bold leading-none">Lore</h1>
-            <hr class="my-1 border-t-2 border-[#929292]">
-            <div class="space-y-4 text-[18px] leading-5">
-                <p>
-                    I just saw a portal and I just… decided to step through. Why? Because I’m a
-                    moron,
-                    that’s why.
-                </p>
-                <p>
-                    The fog keeps it stable – the cells and the joints. The cradles. They like the
-                    fog.
-                </p>
-                <p>
-                    I’ve tried choking them – stop the fog- but they last a while. A lot longer than
-                    I’d
-                    survive in the fog. Couple hours, maybe.
-                </p>
-                <p>
-                    The cradle goo is sustainable – I feed it, and in return it gives me food.
-                    Tastes
-                    like clam chowder, sorta.
-                </p>
-                <p>
-                    I see things come and go, ferried by giant beasts. When they swim close, I can
-                    see
-                    inside. I’ve seen creatures and weapons and ships – ferried from the dark end to
-                    the
-                    light. Seen planets and moons, too. Not sure where they’re taking it all. Swear
-                    I
-                    saw a CHEF bot once.
-                </p>
-                <p>Anyways, uh… where do I go from here?</p>
-            </div>
-        </x-corner-frame>
 
     </div>
 
