@@ -13,7 +13,6 @@ Route::view('/interactables-page', 'interactables-page')->name('interactables-pa
 Route::view('/monsters-hub', 'monsters-hub')->name('monsters-hub');
 Route::view('/monsters-page', 'monsters-page')->name('monsters-page');
 
-
 Route::middleware(['auth', 'verified'])->group(function () {
     Route::view('dashboard', 'dashboard')->name('dashboard');
 });
