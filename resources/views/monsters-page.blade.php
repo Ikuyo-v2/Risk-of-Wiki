@@ -32,16 +32,28 @@
                 <table class="">
                     <tbody>
                         <tr>
-                            <td class="text-[24px] pr-8 whitespace-nowrap">Common</td>
-                            <td class="text-[18px]">0%</td>
+                            <td class="text-[24px] pr-8 whitespace-nowrap">Health</td>
+                            <td class="text-[18px]">1615 (+485 per level) </td>
                         </tr>
                         <tr>
-                            <td class="text-[24px] pr-8 whitespace-nowrap">Uncommon</td>
-                            <td class="text-[18px]">80%</td>
+                            <td class="text-[24px] pr-8 whitespace-nowrap">Health Regen</td>
+                            <td class="text-[18px]">0.6 (+0.12 per level)</td>
                         </tr>
                         <tr>
-                            <td class="text-[24px] pr-8 whitespace-nowrap">Legendary</td>
-                            <td class="text-[18px]">20%</td>
+                            <td class="text-[24px] pr-8 whitespace-nowrap">Damage</td>
+                            <td class="text-[18px]">35 (+7 per level) </td>
+                        </tr>
+                        <tr>
+                            <td class="text-[24px] pr-8 whitespace-nowrap">Speed</td>
+                            <td class="text-[18px]">8 m/s</td>
+                        </tr>
+                        <tr>
+                            <td class="text-[24px] pr-8 whitespace-nowrap">Armor</td>
+                            <td class="text-[18px]">0</td>
+                        </tr>
+                        <tr>
+                            <td class="text-[24px] pr-8 whitespace-nowrap">Family</td>
+                            <td class="text-[18px]">Lunar</td>
                         </tr>
                         <tr>
                             <td class="text-[24px] pr-8 whitespace-nowrap">DLC</td>
@@ -51,8 +63,7 @@
                 </table>
                 <br>
                 <p class="text-[18px] text-[#929292] text-center leading-5">
-                    Large Chests cost twice as much as Small Chests and are less common, but they always contain an item
-                    of at least uncommon rarity and have a greatly increased chance to contain a legendary item.
+                    Zenith Designs
                 </p>
             </div>
         </div>
@@ -61,12 +72,15 @@
     <div class="pt-10 grid grid-cols-1 gap-8">
 
 
-        <x-desc-column title="Lunar Chimera [Golem]"
-            description="Not to be confused with Lunar Chimera (Wisp) Lunar Chimera (Wisp) or Lunar Chimera (Exploder) Lunar Chimera (Exploder).
-            The Lunar Chimera is a monster, and is part of the Lunar Chimera (Wisp) Lunar Chimera (Golem) Lunar Chimera (Exploder) Lunar monster family. ">
-        </x-desc-column>
 
-        
+        <x-monster-abiltiy-column primary="Twinshot Attack"
+            primary_desc="The Lunar Chimera charges his cannons for 3 seconds and then fires 10 explosive balls at 0.15s intervals. Both timings scale with attack speed. Each projectile moves in wavey pattern at 40m/s and explodes upon impact or after 5 seconds dealing 100% damage with a proc coefficient of 1.0 in a radius of 8m with sweet spot falloff. The skill has a cooldown of 3 seconds, which starts when the charge up time finishes. "
+            secondary="Lunar Shell"
+            secondary_desc="Bright light flashes surround the Lunar Chimera which then make it glow light blue and 4 shields appear rotating around it similar to Rose Buckler Rose Buckler's effect. This is an unused buff called Lunar Shell, which caps any incoming instance of damage to 10% of the holder's max health. This skill has a cooldown of 30 seconds, which does not start for 2.4 seconds since its activation. This duration scales with attack speed. "
+            utility="Exhausting Stream"
+            utility_desc="exhaust and cooling the cannons, shoots a high preassure stream out of the body in every direction, knocking back enemies and recharges every abiity on cooldown. this skill forces the player to pay attention to the Lunar Chimera's body and its exhausts, as it will be a tell for when the Lunar Chimera is about to use this skill. This skill has a cooldown of 60 seconds. "
+            special="Perfected design"
+            special_desc="The Lunar Chimera redesigns its form into one of the other two forms after dying, redesigning takes 30 seconds and will fails if damaged and will truly dies if it takes damage during the redesigning process. The Lunar Chimera can only redesign into one of the other two forms, and cannot redesign into its original form. This skill has a cooldown of 120 seconds. "></x-monster-abiltiy-column>
 
         <x-lore-column lore="Your completions of my designs are uneasy, brother. Let me show you their purpose.
 

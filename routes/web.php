@@ -13,6 +13,15 @@ Route::view('/interactables-page', 'interactables-page')->name('interactables-pa
 Route::view('/monsters-hub', 'monsters-hub')->name('monsters-hub');
 Route::view('/monsters-page', 'monsters-page')->name('monsters-page');
 
+Route::view('/drones-hub', 'drones-hub')->name('drones-hub');
+Route::view('/drones-page', 'drones-page')->name('drones-page');
+
+Route::view('/items-hub', 'items-hub')->name('items-hub');
+Route::view('/items-page', 'items-page')->name('items-page');
+
+Route::view('/survivors-hub', 'survivors-hub')->name('survivors-hub');
+Route::view('/survivors-page', 'survivors-page')->name('survivors-page');
+
 
 Route::middleware(['auth', 'verified'])->group(function () {
     Route::view('dashboard', 'dashboard')->name('dashboard');
