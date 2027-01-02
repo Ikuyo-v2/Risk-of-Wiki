@@ -71,18 +71,34 @@
 
 
     <div class="pt-10 grid grid-cols-1 gap-8">
-        <x-survivor-ability passive="ENV Suit"
-            passive_desc="Holding the Jump key causes the Artificer to hover in the air." passive_cooldown=""
-            passive_proc="" passive_img="{{asset('images/passive.png')}}" primary="Flame Bolt"
-            primary_desc="Ignite. Rapid. Fire a bolt for 280% damage. Hold up to 4. " primary_cooldown="1.3s"
-            primary_proc="1.0" primary_img="{{asset('images/primary.png')}}" secondary="Charged Nano-Bomb"
-            secondary_desc="Stunning. Charge up a exploding nano-bomb that deals 400%-2000% damage. "
-            secondary_cooldown="5s" secondary_proc="1.0" secondary_img="{{asset('images/secondary.png')}}"
-            utility="Snapfreeze" utility_desc="Freezing. Create a barrier that hurts enemies for 100% damage. "
-            utility_cooldown="12s" utility_proc="1.0 x 12" utility_img="{{asset('images/utility.png')}}"
-            special="Flamethrower" special_desc="Ignite. Burn all enemies in front of you for 2000% damage. "
-            special_cooldown="5s" special_proc="1.0 x 22+ "
-            special_img="{{asset('images/special.png')}}"></x-survivor-ability>
+        <x-survivor-ability
+            passive="ENV Suit"
+            passive_desc="Holding the Jump key causes the Artificer to hover in the air."
+            passive_cooldown=""
+            passive_proc=""
+            passive_img="{{ asset('images/passive.png') }}"
+            primary="Flame Bolt"
+            primary_desc="Ignite. Rapid. Fire a bolt for 280% damage. Hold up to 4."
+            primary_cooldown="1.3s"
+            primary_proc="1.0"
+            primary_img="{{ asset('images/primary.png') }}"
+            secondary="Charged Nano-Bomb"
+            secondary_desc="Stunning. Charge up a exploding nano-bomb that deals 400%-2000% damage."
+            secondary_cooldown="5s"
+            secondary_proc="1.0"
+            secondary_img="{{ asset('images/secondary.png') }}"
+            utility="Snapfreeze"
+            utility_desc="Freezing. Create a barrier that hurts enemies for 100% damage."
+            utility_cooldown="12s"
+            utility_proc="1.0 x 12"
+            utility_img="{{ asset('images/utility.png') }}"
+            special="Flamethrower"
+            special_desc="Ignite. Burn all enemies in front of you for 2000% damage."
+            special_cooldown="5s"
+            special_proc="1.0 x 22+"
+            special_img="{{ asset('images/special.png') }}"
+        >
+        </x-survivor-ability>
 
 
         <x-lore-column
